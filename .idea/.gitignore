@@ -8,3 +8,7 @@
 /dataSources.local.xml
 # Editor-based HTTP Client requests
 /httpRequests/
+/dab-pynb.iml
+/misc.xml
+/modules.xml
+/vcs.xml
